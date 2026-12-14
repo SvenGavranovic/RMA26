@@ -1,4 +1,7 @@
-# Predškolske igre (Android)
+# RMA26
+GitHub repo za projekt iz predmeta Razvoj mobilnih aplikacija.
+
+## Predškolske igre (Android)
 
 Edukativna Android igra za djecu predškolske dobi. Ovo je port Unity igre iz završnog rada
 u Kotlin + Jetpack Compose.
