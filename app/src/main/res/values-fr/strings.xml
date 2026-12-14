@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jeux préscolaires</string>
+    <string name="game_alphabet">Alphabet</string>
+    <string name="game_coloring">Coloriage</string>
+    <string name="game_memory">Mémoire</string>
+    <string name="game_numbers">Chiffres</string>
+    <string name="game_sequence">Continue la suite</string>
+    <string name="game_puzzle">Puzzle</string>
+    <string name="settings">Paramètres</string>
+    <string name="settings_music">Musique</string>
+    <string name="settings_sounds">Sons</string>
+    <string name="settings_language">Langue</string>
+    <string name="victory">Bravo !</string>
+    <string name="action_back">Retour</string>
+    <string name="action_home">Accueil</string>
+    <string name="action_next">Suivant</string>
+    <string name="action_play_again">Rejouer</string>
+    <string name="action_undo">Annuler</string>
+    <string name="action_reset">Recommencer</string>
+    <string name="action_eraser">Gomme</string>
+    <string name="action_save">Enregistrer l’image</string>
+    <string name="saved_to_gallery">Enregistré dans la galerie !</string>
+    <string name="save_failed">Échec de l’enregistrement</string>
+</resources>

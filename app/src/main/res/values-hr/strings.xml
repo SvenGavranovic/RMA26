@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Predškolske igre</string>
+    <string name="game_alphabet">Abeceda</string>
+    <string name="game_coloring">Bojanka</string>
+    <string name="game_memory">Memori</string>
+    <string name="game_numbers">Brojevi</string>
+    <string name="game_sequence">Nastavi niz</string>
+    <string name="game_puzzle">Slagalica</string>
+    <string name="settings">Postavke</string>
+    <string name="settings_music">Glazba</string>
+    <string name="settings_sounds">Zvukovi</string>
+    <string name="settings_language">Jezik</string>
+    <string name="victory">Bravo!</string>
+    <string name="action_back">Natrag</string>
+    <string name="action_home">Početna</string>
+    <string name="action_next">Sljedeće</string>
+    <string name="action_play_again">Igraj ponovno</string>
+    <string name="action_undo">Poništi</string>
+    <string name="action_reset">Kreni ispočetka</string>
+    <string name="action_eraser">Gumica</string>
+    <string name="action_save">Spremi sliku</string>
+    <string name="saved_to_gallery">Spremljeno u galeriju!</string>
+    <string name="save_failed">Spremanje nije uspjelo</string>
+</resources>

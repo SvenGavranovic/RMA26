@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Giochi prescolari</string>
+    <string name="game_alphabet">Alfabeto</string>
+    <string name="game_coloring">Album da colorare</string>
+    <string name="game_memory">Memory</string>
+    <string name="game_numbers">Numeri</string>
+    <string name="game_sequence">Continua la sequenza</string>
+    <string name="game_puzzle">Puzzle</string>
+    <string name="settings">Impostazioni</string>
+    <string name="settings_music">Musica</string>
+    <string name="settings_sounds">Suoni</string>
+    <string name="settings_language">Lingua</string>
+    <string name="victory">Bravo!</string>
+    <string name="action_back">Indietro</string>
+    <string name="action_home">Home</string>
+    <string name="action_next">Avanti</string>
+    <string name="action_play_again">Gioca ancora</string>
+    <string name="action_undo">Annulla</string>
+    <string name="action_reset">Ricomincia</string>
+    <string name="action_eraser">Gomma</string>
+    <string name="action_save">Salva immagine</string>
+    <string name="saved_to_gallery">Salvato nella galleria!</string>
+    <string name="save_failed">Salvataggio non riuscito</string>
+</resources>
